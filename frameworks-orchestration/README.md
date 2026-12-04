@@ -4,8 +4,8 @@
 
 [← Back to Main Repository](../README.md) • [⭐ Star Repository](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
-[![Tools in Category](https://img.shields.io/static/v1?label=Tools&message=107&color=blue&style=for-the-badge)](./) 
-[![Category Stars](https://img.shields.io/static/v1?label=Category%20Stars&message=1745.7k+&color=yellow&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
+[![Tools in Category](https://img.shields.io/static/v1?label=Tools&message=108&color=blue&style=for-the-badge)](./) 
+[![Category Stars](https://img.shields.io/static/v1?label=Category%20Stars&message=1753.4k+&color=yellow&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
 [![Updated](https://img.shields.io/static/v1?label=Updated&message=2026-12-04&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
 ---
@@ -50,6 +50,7 @@
 | [**`get_jobs`**](https://github.com/loks666/get_jobs) | 💼【AI找工作助手】全平台自动投简历脚本：(boss、前程无忧、猎聘、智联招聘) | [![Stars](https://img.shields.io/github/stars/loks666/get_jobs?style=flat&label=⭐)](https://github.com/loks666/get_jobs) | `Java` | [Explore ↗](https://github.com/loks666/get_jobs) |
 | [**`android-ad-cleaner`**](https://github.com/rddmwmddr/android-ad-cleaner) | 关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。 | [![Stars](https://img.shields.io/github/stars/rddmwmddr/android-ad-cleaner?style=flat&label=⭐)](https://github.com/rddmwmddr/android-ad-cleaner) | `Python` | [Explore ↗](https://github.com/rddmwmddr/android-ad-cleaner) |
 | [**`tick-stock-panel`**](https://github.com/shy3130/tick-stock-panel) | TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 - LLM能力驱使策略定制+个股分析+复盘 - 自由接入第三方数据源与个性化扩展数据 - 能力插件化可自由扩展开发 | [![Stars](https://img.shields.io/github/stars/shy3130/tick-stock-panel?style=flat&label=⭐)](https://github.com/shy3130/tick-stock-panel) | `Python` | [Explore ↗](https://github.com/shy3130/tick-stock-panel) |
+| [**`Orkas`**](https://github.com/Orkas-AI/Orkas) | MIT-licensed local-first desktop workspace for macOS and Windows. Commander coordinates specialist agents on project files and produces editable reports and presentations. Supports multiple model providers. | [![Stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=flat&label=⭐)](https://github.com/Orkas-AI/Orkas) | `JavaScript` | [Explore ↗](https://github.com/Orkas-AI/Orkas) |
 | [**`dramaclaw`**](https://github.com/dramaclaw/dramaclaw) | A general-purpose AIGC video engine: script to finished film in one pipeline — dramas, ads, product videos, otome games, and more. - 通用 AIGC 视频引擎 —— 从剧本到成片一条流水线，漫剧、广告、电商、乙游皆可 | [![Stars](https://img.shields.io/github/stars/dramaclaw/dramaclaw?style=flat&label=⭐)](https://github.com/dramaclaw/dramaclaw) | `Python` | [Explore ↗](https://github.com/dramaclaw/dramaclaw) |
 | [**`ArcReel`**](https://github.com/ArcReel/ArcReel) | AI Agent 驱动的开源可自部署视频工作台：将小说与剧本转为角色、场景、道具资产、分镜、视频和剪映草稿，支持跨镜头一致性、多供应商与费用追踪 - Self-hosted AI video workspace for stories, storyboards and short-form video production | [![Stars](https://img.shields.io/github/stars/ArcReel/ArcReel?style=flat&label=⭐)](https://github.com/ArcReel/ArcReel) | `Python` | [Explore ↗](https://github.com/ArcReel/ArcReel) |
 | [**`nexent`**](https://github.com/ModelEngine-Group/nexent) | Nexent is a zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles — unified tools, skills, memory, and orchestration with built-in constraints, feedback loops, and control planes. | [![Stars](https://img.shields.io/github/stars/ModelEngine-Group/nexent?style=flat&label=⭐)](https://github.com/ModelEngine-Group/nexent) | `Python` | [Explore ↗](https://github.com/ModelEngine-Group/nexent) |
