@@ -4,9 +4,9 @@
 
 [← Back to Main Repository](../README.md) • [⭐ Star Repository](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
-[![Tools in Category](https://img.shields.io/static/v1?label=Tools&message=36&color=blue&style=for-the-badge)](./) 
-[![Category Stars](https://img.shields.io/static/v1?label=Category%20Stars&message=629.1k+&color=yellow&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
-[![Updated](https://img.shields.io/static/v1?label=Updated&message=2026-12-05&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem)
+[![Tools in Category](https://img.shields.io/static/v1?label=Tools&message=35&color=blue&style=for-the-badge)](./) 
+[![Category Stars](https://img.shields.io/static/v1?label=Category%20Stars&message=599.0k+&color=yellow&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
+[![Updated](https://img.shields.io/static/v1?label=Updated&message=2026-12-06&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
 ---
 
@@ -22,7 +22,6 @@
 | [**`CodeWhale`**](https://github.com/Hmbown/CodeWhale) | Open-source coding agent for your terminal, built in Rust and on a journey of continuous community improvement. Issues and PRs welcome. | [![Stars](https://img.shields.io/github/stars/Hmbown/CodeWhale?style=flat&label=⭐)](https://github.com/Hmbown/CodeWhale) | `Rust` | [Explore ↗](https://github.com/Hmbown/CodeWhale) |
 | [**`dsh-Go`**](https://github.com/ccch1mneyyy/dsh-Go) | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 | [![Stars](https://img.shields.io/github/stars/ccch1mneyyy/dsh-Go?style=flat&label=⭐)](https://github.com/ccch1mneyyy/dsh-Go) | `Dart` | [Explore ↗](https://github.com/ccch1mneyyy/dsh-Go) |
 | [**`DeepSeek-Reasonix`**](https://github.com/esengine/DeepSeek-Reasonix) | A reliable coding agent for complex software engineering tasks. | [![Stars](https://img.shields.io/github/stars/esengine/DeepSeek-Reasonix?style=flat&label=⭐)](https://github.com/esengine/DeepSeek-Reasonix) | `Go` | [Explore ↗](https://github.com/esengine/DeepSeek-Reasonix) |
-| [**`qwen-code`**](https://github.com/QwenLM/qwen-code) | An open-source AI coding agent that lives in your terminal. | [![Stars](https://img.shields.io/github/stars/QwenLM/qwen-code?style=flat&label=⭐)](https://github.com/QwenLM/qwen-code) | `TypeScript` | [Explore ↗](https://github.com/QwenLM/qwen-code) |
 | [**`planning-with-files`**](https://github.com/OthmanAdi/planning-with-files) | Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents. | [![Stars](https://img.shields.io/github/stars/OthmanAdi/planning-with-files?style=flat&label=⭐)](https://github.com/OthmanAdi/planning-with-files) | `Shell` | [Explore ↗](https://github.com/OthmanAdi/planning-with-files) |
 | [**`nocobase`**](https://github.com/nocobase/nocobase) | NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions. | [![Stars](https://img.shields.io/github/stars/nocobase/nocobase?style=flat&label=⭐)](https://github.com/nocobase/nocobase) | `TypeScript` | [Explore ↗](https://github.com/nocobase/nocobase) |
 | [**`jcode`**](https://github.com/1jehuang/jcode) | High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows | [![Stars](https://img.shields.io/github/stars/1jehuang/jcode?style=flat&label=⭐)](https://github.com/1jehuang/jcode) | `Rust` | [Explore ↗](https://github.com/1jehuang/jcode) |
