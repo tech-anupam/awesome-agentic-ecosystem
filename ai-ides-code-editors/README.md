@@ -4,9 +4,9 @@
 
 [← Back to Main Repository](../README.md) • [⭐ Star Repository](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
-[![Tools in Category](https://img.shields.io/static/v1?label=Tools&message=42&color=blue&style=for-the-badge)](./) 
-[![Category Stars](https://img.shields.io/static/v1?label=Category%20Stars&message=220.4k+&color=yellow&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
-[![Updated](https://img.shields.io/static/v1?label=Updated&message=2026-12-06&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem)
+[![Tools in Category](https://img.shields.io/static/v1?label=Tools&message=43&color=blue&style=for-the-badge)](./) 
+[![Category Stars](https://img.shields.io/static/v1?label=Category%20Stars&message=220.7k+&color=yellow&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
+[![Updated](https://img.shields.io/static/v1?label=Updated&message=2026-12-07&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
 ---
 
@@ -56,6 +56,7 @@
 | [**`Coloride-old`**](https://github.com/Color-IDE/Coloride-old) | A local desktop IDE. Open a folder and edit, run a terminal, and browse on your own machine. Sign-in and the agent are optional. | [![Stars](https://img.shields.io/github/stars/Color-IDE/Coloride-old?style=flat&label=⭐)](https://github.com/Color-IDE/Coloride-old) | `TypeScript` | [Explore ↗](https://github.com/Color-IDE/Coloride-old) |
 | [**`Coloride-old`**](https://github.com/coloride-group/Coloride-old) | A local desktop IDE. Open a folder and edit, run a terminal, and browse on your own machine. Sign-in and the agent are optional. | [![Stars](https://img.shields.io/github/stars/coloride-group/Coloride-old?style=flat&label=⭐)](https://github.com/coloride-group/Coloride-old) | `TypeScript` | [Explore ↗](https://github.com/coloride-group/Coloride-old) |
 | [**`tempest`**](https://github.com/tempestai-dev/tempest) | Agentic Engineering that actually scales. Run Claude Code, Codex, Gemini and any other CLI Agents in parallel with upto 86% fewer tokens and 92% fewer tool calls | [![Stars](https://img.shields.io/github/stars/tempestai-dev/tempest?style=flat&label=⭐)](https://github.com/tempestai-dev/tempest) | `TypeScript` | [Explore ↗](https://github.com/tempestai-dev/tempest) |
+| [**`antigravity-zh-launcher`**](https://github.com/guuguo/antigravity-zh-launcher) | Non-intrusive multi-language launcher for Google Antigravity (日本語/한국어/한글/繁體中文/中文/9 languages, AI thinking localization) - Antigravity 多语言无损启动器 | [![Stars](https://img.shields.io/github/stars/guuguo/antigravity-zh-launcher?style=flat&label=⭐)](https://github.com/guuguo/antigravity-zh-launcher) | `PowerShell` | [Explore ↗](https://github.com/guuguo/antigravity-zh-launcher) |
 
 ---
 
