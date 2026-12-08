@@ -4,9 +4,9 @@
 
 [← Back to Main Repository](../README.md) • [⭐ Star Repository](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
-[![Tools in Category](https://img.shields.io/static/v1?label=Tools&message=33&color=blue&style=for-the-badge)](./) 
-[![Category Stars](https://img.shields.io/static/v1?label=Category%20Stars&message=497.8k+&color=yellow&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
-[![Updated](https://img.shields.io/static/v1?label=Updated&message=2026-12-07&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem)
+[![Tools in Category](https://img.shields.io/static/v1?label=Tools&message=35&color=blue&style=for-the-badge)](./) 
+[![Category Stars](https://img.shields.io/static/v1?label=Category%20Stars&message=601.1k+&color=yellow&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
+[![Updated](https://img.shields.io/static/v1?label=Updated&message=2026-12-08&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
 ---
 
@@ -15,8 +15,10 @@
 | Tool | Description | Stars | Language | Direct Link |
 | :--- | :--- | :---: | :---: | :---: |
 | [**`openinterpreter`**](https://github.com/openinterpreter/openinterpreter) | A coding agent for open models like Kimi K3.1 and GLM 5.3 | [![Stars](https://img.shields.io/github/stars/openinterpreter/openinterpreter?style=flat&label=⭐)](https://github.com/openinterpreter/openinterpreter) | `Rust` | [Explore ↗](https://github.com/openinterpreter/openinterpreter) |
+| [**`ai-agent-book`**](https://github.com/bojieli/ai-agent-book) | 《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码 | [![Stars](https://img.shields.io/github/stars/bojieli/ai-agent-book?style=flat&label=⭐)](https://github.com/bojieli/ai-agent-book) | `Python` | [Explore ↗](https://github.com/bojieli/ai-agent-book) |
 | [**`awesome-claude-code`**](https://github.com/hesreallyhim/awesome-claude-code) | A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins | [![Stars](https://img.shields.io/github/stars/hesreallyhim/awesome-claude-code?style=flat&label=⭐)](https://github.com/hesreallyhim/awesome-claude-code) | `Python` | [Explore ↗](https://github.com/hesreallyhim/awesome-claude-code) |
 | [**`OpenHands`**](https://github.com/All-Hands-AI/OpenHands) | OpenHands: Code Less, Make More. A platform for software development agents capable of doing anything a human developer can do. | [![Stars](https://img.shields.io/github/stars/All-Hands-AI/OpenHands?style=flat&label=⭐)](https://github.com/All-Hands-AI/OpenHands) | `Python` | [Explore ↗](https://github.com/All-Hands-AI/OpenHands) |
+| [**`Codewhale`**](https://github.com/codewhale-hq/Codewhale) | Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts. | [![Stars](https://img.shields.io/github/stars/codewhale-hq/Codewhale?style=flat&label=⭐)](https://github.com/codewhale-hq/Codewhale) | `Rust` | [Explore ↗](https://github.com/codewhale-hq/Codewhale) |
 | [**`CodeWhale`**](https://github.com/Hmbown/CodeWhale) | Open-source coding agent for your terminal, built in Rust and on a journey of continuous community improvement. Issues and PRs welcome. | [![Stars](https://img.shields.io/github/stars/Hmbown/CodeWhale?style=flat&label=⭐)](https://github.com/Hmbown/CodeWhale) | `Rust` | [Explore ↗](https://github.com/Hmbown/CodeWhale) |
 | [**`dsh-Go`**](https://github.com/ccch1mneyyy/dsh-Go) | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 | [![Stars](https://img.shields.io/github/stars/ccch1mneyyy/dsh-Go?style=flat&label=⭐)](https://github.com/ccch1mneyyy/dsh-Go) | `Dart` | [Explore ↗](https://github.com/ccch1mneyyy/dsh-Go) |
 | [**`DeepSeek-Reasonix`**](https://github.com/esengine/DeepSeek-Reasonix) | A reliable coding agent for complex software engineering tasks. | [![Stars](https://img.shields.io/github/stars/esengine/DeepSeek-Reasonix?style=flat&label=⭐)](https://github.com/esengine/DeepSeek-Reasonix) | `Go` | [Explore ↗](https://github.com/esengine/DeepSeek-Reasonix) |
