@@ -4,9 +4,9 @@
 
 [← Back to Main Repository](../README.md) • [⭐ Star Repository](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
-[![Tools in Category](https://img.shields.io/static/v1?label=Tools&message=99&color=blue&style=for-the-badge)](./) 
-[![Category Stars](https://img.shields.io/static/v1?label=Category%20Stars&message=855.8k+&color=yellow&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
-[![Updated](https://img.shields.io/static/v1?label=Updated&message=2026-12-13&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem)
+[![Tools in Category](https://img.shields.io/static/v1?label=Tools&message=98&color=blue&style=for-the-badge)](./) 
+[![Category Stars](https://img.shields.io/static/v1?label=Category%20Stars&message=856.5k+&color=yellow&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
+[![Updated](https://img.shields.io/static/v1?label=Updated&message=2026-12-14&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
 ---
 
@@ -92,7 +92,6 @@
 | [**`flyto-core`**](https://github.com/flytohub/flyto-core) | AI said it finished. Flyto2 shows the proof. | [![Stars](https://img.shields.io/github/stars/flytohub/flyto-core?style=flat&label=⭐)](https://github.com/flytohub/flyto-core) | `Python` | [Explore ↗](https://github.com/flytohub/flyto-core) |
 | [**`dsh-ego-browser`**](https://github.com/Fisfzy/dsh-ego-browser) | DSH（DeepSeek Harness）插件：把 ego-lite 浏览器（给 AI Agent 用的 Chromium）接入 HARNESS——13 个结构化 ego_* 工具（文本语义快照、语义定位点击、表单填充、截图、CDP 控制、任务空间隔离），内置 ego 运行时，Linux + Chrome 开箱即用，无需克隆官方仓库或手动构建。 | [![Stars](https://img.shields.io/github/stars/Fisfzy/dsh-ego-browser?style=flat&label=⭐)](https://github.com/Fisfzy/dsh-ego-browser) | `JavaScript` | [Explore ↗](https://github.com/Fisfzy/dsh-ego-browser) |
 | [**`bux`**](https://github.com/browser-use/bux) | Browser Use Box: a 24/7 Claude Code agent for Playwright-style browser automation with Browser Use Cloud, Telegram, and a real browser on any box you own. | [![Stars](https://img.shields.io/github/stars/browser-use/bux?style=flat&label=⭐)](https://github.com/browser-use/bux) | `Python` | [Explore ↗](https://github.com/browser-use/bux) |
-| [**`openbrowser-ai`**](https://github.com/billy-enrizky/openbrowser-ai) | OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, interact with, and extract information from web pages autonomously. | [![Stars](https://img.shields.io/github/stars/billy-enrizky/openbrowser-ai?style=flat&label=⭐)](https://github.com/billy-enrizky/openbrowser-ai) | `Python` | [Explore ↗](https://github.com/billy-enrizky/openbrowser-ai) |
 | [**`PhysiClaw`**](https://github.com/physiclaw/PhysiClaw) | The AI agent that physically operates a phone — the way you do. | [![Stars](https://img.shields.io/github/stars/physiclaw/PhysiClaw?style=flat&label=⭐)](https://github.com/physiclaw/PhysiClaw) | `Python` | [Explore ↗](https://github.com/physiclaw/PhysiClaw) |
 | [**`camofox-browser`**](https://github.com/redf0x1/camofox-browser) | Anti-detection browser server for AI agents — REST API wrapping Camoufox engine with OpenClaw plugin support | [![Stars](https://img.shields.io/github/stars/redf0x1/camofox-browser?style=flat&label=⭐)](https://github.com/redf0x1/camofox-browser) | `JavaScript` | [Explore ↗](https://github.com/redf0x1/camofox-browser) |
 | [**`oya-browser`**](https://github.com/OyadotAI/oya-browser) | HIPAA-compliant browser for AI agents: an AI browser on desktop, agentic browsers in the cloud, every action audited. | [![Stars](https://img.shields.io/github/stars/OyadotAI/oya-browser?style=flat&label=⭐)](https://github.com/OyadotAI/oya-browser) | `TypeScript` | [Explore ↗](https://github.com/OyadotAI/oya-browser) |

@@ -4,9 +4,9 @@
 
 [← Back to Main Repository](../README.md) • [⭐ Star Repository](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
-[![Tools in Category](https://img.shields.io/static/v1?label=Tools&message=20&color=blue&style=for-the-badge)](./) 
-[![Category Stars](https://img.shields.io/static/v1?label=Category%20Stars&message=61.2k+&color=yellow&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
-[![Updated](https://img.shields.io/static/v1?label=Updated&message=2026-12-13&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem)
+[![Tools in Category](https://img.shields.io/static/v1?label=Tools&message=21&color=blue&style=for-the-badge)](./) 
+[![Category Stars](https://img.shields.io/static/v1?label=Category%20Stars&message=61.6k+&color=yellow&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
+[![Updated](https://img.shields.io/static/v1?label=Updated&message=2026-12-14&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
 ---
 
@@ -27,6 +27,7 @@
 | [**`accelerated-container-image`**](https://github.com/containerd/accelerated-container-image) | A production-ready remote/on-demand container/sandbox/vm image format (overlaybd) and snapshotter | [![Stars](https://img.shields.io/github/stars/containerd/accelerated-container-image?style=flat&label=⭐)](https://github.com/containerd/accelerated-container-image) | `Go` | [Explore ↗](https://github.com/containerd/accelerated-container-image) |
 | [**`overlaybd`**](https://github.com/containerd/overlaybd) | Overlaybd: a block based remote image format for containers/vms/sandboxes. The storage backend of containerd/accelerated-container-image. | [![Stars](https://img.shields.io/github/stars/containerd/overlaybd?style=flat&label=⭐)](https://github.com/containerd/overlaybd) | `C++` | [Explore ↗](https://github.com/containerd/overlaybd) |
 | [**`open-managed-agents`**](https://github.com/openma-ai/open-managed-agents) | OpenMA handles sessions, execution and recovery, so you can build and run agents with any model, any harness, any sandbox, on any cloud. An open-source, self-hostable alternative to Claude Managed Agents and OpenAI Agents API. | [![Stars](https://img.shields.io/github/stars/openma-ai/open-managed-agents?style=flat&label=⭐)](https://github.com/openma-ai/open-managed-agents) | `TypeScript` | [Explore ↗](https://github.com/openma-ai/open-managed-agents) |
+| [**`openguardrails`**](https://github.com/openguardrails/openguardrails) | Open source guardrails for any AI agent. Write a policy once. Enforce it across your agents, tools, and workflows. Manage the fastest AI gateway, guardrails, tool permissions, sandboxes and endpoint agents in one console. | [![Stars](https://img.shields.io/github/stars/openguardrails/openguardrails?style=flat&label=⭐)](https://github.com/openguardrails/openguardrails) | `TypeScript` | [Explore ↗](https://github.com/openguardrails/openguardrails) |
 | [**`deltabox-lite`**](https://github.com/delta-box/deltabox-lite) | Lightweight, agent-native sandboxing with diff, commit and abort | [![Stars](https://img.shields.io/github/stars/delta-box/deltabox-lite?style=flat&label=⭐)](https://github.com/delta-box/deltabox-lite) | `Rust` | [Explore ↗](https://github.com/delta-box/deltabox-lite) |
 | [**`devbox`**](https://github.com/rudderlabs/devbox) | Open source autonomous engineering harness in your cloud. One sandbox per task, no real secrets inside. | [![Stars](https://img.shields.io/github/stars/rudderlabs/devbox?style=flat&label=⭐)](https://github.com/rudderlabs/devbox) | `TypeScript` | [Explore ↗](https://github.com/rudderlabs/devbox) |
 | [**`open-daytona`**](https://github.com/andylizf/open-daytona) | Self-hosted sandboxes for agent RL on Slurm clusters: rootless gVisor, no Docker, no root, driven by the unmodified Daytona Python SDK. | [![Stars](https://img.shields.io/github/stars/andylizf/open-daytona?style=flat&label=⭐)](https://github.com/andylizf/open-daytona) | `Python` | [Explore ↗](https://github.com/andylizf/open-daytona) |
