@@ -18932,5 +18932,25 @@
     ],
     "added_at": "2026-11-14",
     "last_updated": "2026-11-14"
+  },
+  {
+    "full_name": "healthvietnam/healthvietnam.com",
+    "name": "healthvietnam.com",
+    "url": "https://github.com/healthvietnam/healthvietnam.com",
+    "description": "Zero-auth read-only Remote MCP server (https://healthvietnam.com/mcp, 12 tools), 60 browser-private clinical calculators (60/60 via MCP), 52 evidence-based health quizzes (28 specialties), 5 installable SKILL.md skills, localized Methodology Centers, and 134,700+ Vietnam medical/BHYT facilities across 15 languages (educational reference only, Zero-PHI).",
+    "category": "mcp_servers",
+    "stars": 7,
+    "forks": 0,
+    "language": "Astro",
+    "topics": [
+      "clinical-calculators",
+      "healthcare",
+      "mcp-server",
+      "model-context-protocol",
+      "agent-skills",
+      "zero-phi"
+    ],
+    "added_at": "2026-12-24",
+    "last_updated": "2026-12-24"
   }
 ]

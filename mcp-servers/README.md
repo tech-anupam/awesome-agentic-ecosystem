@@ -4,7 +4,7 @@
 
 [← Back to Main Repository](../README.md) • [⭐ Star Repository](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
-[![Tools in Category](https://img.shields.io/static/v1?label=Tools&message=204&color=blue&style=for-the-badge)](./) 
+[![Tools in Category](https://img.shields.io/static/v1?label=Tools&message=205&color=blue&style=for-the-badge)](./) 
 [![Category Stars](https://img.shields.io/static/v1?label=Category%20Stars&message=3381.0k+&color=yellow&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
 [![Updated](https://img.shields.io/static/v1?label=Updated&message=2026-12-24&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
@@ -218,6 +218,7 @@
 | [**`hotato`**](https://github.com/attenlabs/hotato) | Test voice agents offline. hotato finds talk-overs and missed interruptions in two-channel call recordings, suggests the setting to change, pins each one as a test and proves the fix in CI. Python CLI for Vapi, Retell, LiveKit and Pipecat. No account needed. | [![Stars](https://img.shields.io/github/stars/attenlabs/hotato?style=flat&label=⭐)](https://github.com/attenlabs/hotato) | `Python` | [Explore ↗](https://github.com/attenlabs/hotato) |
 | [**`awesome-hermes-usecases`**](https://github.com/aliaihub/awesome-hermes-usecases) | Curated real-world use cases for Hermes Agent — the self-improving AI agent from Nous Research. Backed by primary sources. | [![Stars](https://img.shields.io/github/stars/aliaihub/awesome-hermes-usecases?style=flat&label=⭐)](https://github.com/aliaihub/awesome-hermes-usecases) | `Python` | [Explore ↗](https://github.com/aliaihub/awesome-hermes-usecases) |
 | [**`blender-ai-copilot-flow`**](https://github.com/tiobeharxi1987/blender-ai-copilot-flow) | A controlled AI workflow for Blender: every copilot edit is a supervised tool call—proposed, approved, executed in sequence, cancellable after the current step and undoable by name—inside a visual studio with a built-in MCP server. · blender-ai-copilot-flow · blender · blender 3d · blender addon · blender plugin · blender extension | [![Stars](https://img.shields.io/github/stars/tiobeharxi1987/blender-ai-copilot-flow?style=flat&label=⭐)](https://github.com/tiobeharxi1987/blender-ai-copilot-flow) | `Multi` | [Explore ↗](https://github.com/tiobeharxi1987/blender-ai-copilot-flow) |
+| [**`healthvietnam.com`**](https://github.com/healthvietnam/healthvietnam.com) | Zero-auth read-only Remote MCP server (https://healthvietnam.com/mcp, 12 tools), 60 browser-private clinical calculators (60/60 via MCP), 52 evidence-based health quizzes (28 specialties), 5 installable SKILL.md skills, localized Methodology Centers, and 134,700+ Vietnam medical/BHYT facilities across 15 languages (educational reference only, Zero-PHI). | [![Stars](https://img.shields.io/github/stars/healthvietnam/healthvietnam.com?style=flat&label=⭐)](https://github.com/healthvietnam/healthvietnam.com) | `Astro` | [Explore ↗](https://github.com/healthvietnam/healthvietnam.com) |
 
 ---
 
