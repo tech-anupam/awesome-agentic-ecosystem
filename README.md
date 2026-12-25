@@ -2,8 +2,8 @@
 
 > A curated, fully automated grand master index of high-impact **AI Agents**, **Model Context Protocol (MCP) Servers**, **AI IDEs & Editors**, **CLI Agent Tools**, **Agent Skills**, and **Multi-Agent Frameworks**. Only battle-tested, high-utility tools — zero junk. 🤖🔌💻
 
-[![Total Tools](https://img.shields.io/static/v1?label=Total%20Tools&message=960&color=blue&style=for-the-badge&logo=github)](./scripts/tools.json) 
-[![Total Stars Tracked](https://img.shields.io/static/v1?label=Total%20Stars&message=13634.8k+&color=yellow&style=for-the-badge&logo=apachespark)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
+[![Total Tools](https://img.shields.io/static/v1?label=Total%20Tools&message=958&color=blue&style=for-the-badge&logo=github)](./scripts/tools.json) 
+[![Total Stars Tracked](https://img.shields.io/static/v1?label=Total%20Stars&message=13609.5k+&color=yellow&style=for-the-badge&logo=apachespark)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
 [![Auto Sync](https://img.shields.io/static/v1?label=Auto%20Sync&message=Daily%20Cron&color=brightgreen&style=for-the-badge&logo=githubactions)](./.github/workflows/update.yml) 
 [![Last Updated](https://img.shields.io/static/v1?label=Updated&message=2026-12-25&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
 [![License: MIT](https://img.shields.io/static/v1?label=License&message=MIT&color=purple&style=for-the-badge)](./LICENSE)
@@ -19,10 +19,10 @@
 | Category Directory | Folder Link | Tools Count | Focus Area |
 | :--- | :--- | :---: | :--- |
 | 💻 **AI Code Editors & Native IDEs** | [`ai-ides-code-editors/`](./ai-ides-code-editors/) | `46 tools` | Next-generation AI-first code editors, IDE forks, and intelligent developer workbenches (Cursor, Windsurf, Trae, Void, PearAI, Zed AI). |
-| 📟 **CLI & Terminal Agent Tools** | [`cli-terminal-agents/`](./cli-terminal-agents/) | `112 tools` | Interactive command-line agents, terminal pair programmers, and shell automation copilots (Claude Code, Gemini CLI, Aider, Goose, Mentat). |
-| 🤖 **Autonomous Software Engineering Agents** | [`autonomous-dev-agents/`](./autonomous-dev-agents/) | `38 tools` | Full-stack autonomous software engineers, issue solvers, and end-to-end project builders (OpenHands, SWE-agent, GPT-Pilot, MetaGPT, Devika). |
-| 🔌 **Model Context Protocol (MCP) Servers** | [`mcp-servers/`](./mcp-servers/) | `202 tools` | Standardized MCP servers, tool connectors, protocol implementations, and registries for Claude Desktop, Cursor, and custom agents. |
-| ⚡ **Agent Skills & Action Toolkits** | [`agent-skills/`](./agent-skills/) | `261 tools` | Function calling suites, tool integrations, external API bridges, and executable skillsets (Composio, Toolhouse, ToolJet). |
+| 📟 **CLI & Terminal Agent Tools** | [`cli-terminal-agents/`](./cli-terminal-agents/) | `111 tools` | Interactive command-line agents, terminal pair programmers, and shell automation copilots (Claude Code, Gemini CLI, Aider, Goose, Mentat). |
+| 🤖 **Autonomous Software Engineering Agents** | [`autonomous-dev-agents/`](./autonomous-dev-agents/) | `37 tools` | Full-stack autonomous software engineers, issue solvers, and end-to-end project builders (OpenHands, SWE-agent, GPT-Pilot, MetaGPT, Devika). |
+| 🔌 **Model Context Protocol (MCP) Servers** | [`mcp-servers/`](./mcp-servers/) | `205 tools` | Standardized MCP servers, tool connectors, protocol implementations, and registries for Claude Desktop, Cursor, and custom agents. |
+| ⚡ **Agent Skills & Action Toolkits** | [`agent-skills/`](./agent-skills/) | `262 tools` | Function calling suites, tool integrations, external API bridges, and executable skillsets (Composio, Toolhouse, ToolJet). |
 | 🧩 **AI Plugins & IDE Extensions** | [`plugins-extensions/`](./plugins-extensions/) | `17 tools` | VS Code extensions, Cursor rules, JetBrains plugins, and environment enhancers for coding assistants (Continue, Roo-Cline, Cursorrules). |
 | 🌐 **Browser & Desktop Automation** | [`browser-automation/`](./browser-automation/) | `106 tools` | Vision-guided web agents, OS-level controllers, Playwright integrations, and GUI agents (Browser-Use, Stagehand, Open-Interpreter, UI-TARS). |
 | 🧠 **Multi-Agent Frameworks & Orchestration** | [`frameworks-orchestration/`](./frameworks-orchestration/) | `113 tools` | Graph-based workflows, conversational multi-agent systems, and stateful agent coordinators (LangGraph, CrewAI, AutoGen, Dify, Swarm). |
@@ -34,10 +34,10 @@
 ## 📑 Quick Navigation
 - [🔥 Top 10 Starred & Trending Tools](#-top-10-starred--trending-tools)
 - [💻 AI Code Editors & Native IDEs (46)](#-ai-ides-code-editors)
-- [📟 CLI & Terminal Agent Tools (112)](#-cli-terminal-agents)
-- [🤖 Autonomous Software Engineering Agents (38)](#-autonomous-dev-agents)
-- [🔌 Model Context Protocol (MCP) Servers (202)](#-mcp-servers)
-- [⚡ Agent Skills & Action Toolkits (261)](#-agent-skills)
+- [📟 CLI & Terminal Agent Tools (111)](#-cli-terminal-agents)
+- [🤖 Autonomous Software Engineering Agents (37)](#-autonomous-dev-agents)
+- [🔌 Model Context Protocol (MCP) Servers (205)](#-mcp-servers)
+- [⚡ Agent Skills & Action Toolkits (262)](#-agent-skills)
 - [🧩 AI Plugins & IDE Extensions (17)](#-plugins-extensions)
 - [🌐 Browser & Desktop Automation (106)](#-browser-automation)
 - [🧠 Multi-Agent Frameworks & Orchestration (113)](#-frameworks-orchestration)
@@ -489,6 +489,7 @@
 | [**`hotato`**](https://github.com/attenlabs/hotato) | Test voice agents offline. hotato finds talk-overs and missed interruptions in two-channel call recordings, suggests the setting to change, pins each one as a test and proves the fix in CI. Python CLI for Vapi, Retell, LiveKit and Pipecat. No account needed. | [![Stars](https://img.shields.io/github/stars/attenlabs/hotato?style=flat&label=⭐)](https://github.com/attenlabs/hotato) | `Python` | [Explore ↗](https://github.com/attenlabs/hotato) |
 | [**`awesome-hermes-usecases`**](https://github.com/aliaihub/awesome-hermes-usecases) | Curated real-world use cases for Hermes Agent — the self-improving AI agent from Nous Research. Backed by primary sources. | [![Stars](https://img.shields.io/github/stars/aliaihub/awesome-hermes-usecases?style=flat&label=⭐)](https://github.com/aliaihub/awesome-hermes-usecases) | `Python` | [Explore ↗](https://github.com/aliaihub/awesome-hermes-usecases) |
 | [**`blender-ai-copilot-flow`**](https://github.com/tiobeharxi1987/blender-ai-copilot-flow) | A controlled AI workflow for Blender: every copilot edit is a supervised tool call—proposed, approved, executed in sequence, cancellable after the current step and undoable by name—inside a visual studio with a built-in MCP server. · blender-ai-copilot-flow · blender · blender 3d · blender addon · blender plugin · blender extension | [![Stars](https://img.shields.io/github/stars/tiobeharxi1987/blender-ai-copilot-flow?style=flat&label=⭐)](https://github.com/tiobeharxi1987/blender-ai-copilot-flow) | `Multi` | [Explore ↗](https://github.com/tiobeharxi1987/blender-ai-copilot-flow) |
+| [**`healthvietnam.com`**](https://github.com/healthvietnam/healthvietnam.com) | Zero-auth read-only Remote MCP server (https://healthvietnam.com/mcp, 12 tools), 60 browser-private clinical calculators (60/60 via MCP), 52 evidence-based health quizzes (28 specialties), 5 installable SKILL.md skills, localized Methodology Centers, and 134,700+ Vietnam medical/BHYT facilities across 15 languages (educational reference only, Zero-PHI). | [![Stars](https://img.shields.io/github/stars/healthvietnam/healthvietnam.com?style=flat&label=⭐)](https://github.com/healthvietnam/healthvietnam.com) | `Astro` | [Explore ↗](https://github.com/healthvietnam/healthvietnam.com) |
 
 ## <a id="-agent-skills"></a>⚡ Agent Skills & Action Toolkits
 > *Function calling suites, tool integrations, external API bridges, and executable skillsets (Composio, Toolhouse, ToolJet).* • [📁 Browse `agent-skills/` Directory](./agent-skills/)
