@@ -2,7 +2,7 @@
 
 > A curated, fully automated grand master index of high-impact **AI Agents**, **Model Context Protocol (MCP) Servers**, **AI IDEs & Editors**, **CLI Agent Tools**, **Agent Skills**, and **Multi-Agent Frameworks**. Only battle-tested, high-utility tools — zero junk. 🤖🔌💻
 
-[![Total Tools](https://img.shields.io/static/v1?label=Total%20Tools&message=992&color=blue&style=for-the-badge&logo=github)](./scripts/tools.json)
+[![Total Tools](https://img.shields.io/static/v1?label=Total%20Tools&message=993&color=blue&style=for-the-badge&logo=github)](./scripts/tools.json) 
 [![Total Stars Tracked](https://img.shields.io/static/v1?label=Total%20Stars&message=13883.7k+&color=yellow&style=for-the-badge&logo=apachespark)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
 [![Auto Sync](https://img.shields.io/static/v1?label=Auto%20Sync&message=Daily%20Cron&color=brightgreen&style=for-the-badge&logo=githubactions)](./.github/workflows/update.yml) 
 [![Last Updated](https://img.shields.io/static/v1?label=Updated&message=2026-12-30&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
@@ -21,7 +21,7 @@
 | 💻 **AI Code Editors & Native IDEs** | [`ai-ides-code-editors/`](./ai-ides-code-editors/) | `48 tools` | Next-generation AI-first code editors, IDE forks, and intelligent developer workbenches (Cursor, Windsurf, Trae, Void, PearAI, Zed AI). |
 | 📟 **CLI & Terminal Agent Tools** | [`cli-terminal-agents/`](./cli-terminal-agents/) | `113 tools` | Interactive command-line agents, terminal pair programmers, and shell automation copilots (Claude Code, Gemini CLI, Aider, Goose, Mentat). |
 | 🤖 **Autonomous Software Engineering Agents** | [`autonomous-dev-agents/`](./autonomous-dev-agents/) | `39 tools` | Full-stack autonomous software engineers, issue solvers, and end-to-end project builders (OpenHands, SWE-agent, GPT-Pilot, MetaGPT, Devika). |
-| 🔌 **Model Context Protocol (MCP) Servers** | [`mcp-servers/`](./mcp-servers/) | `211 tools` | Standardized MCP servers, tool connectors, protocol implementations, and registries for Claude Desktop, Cursor, and custom agents. |
+| 🔌 **Model Context Protocol (MCP) Servers** | [`mcp-servers/`](./mcp-servers/) | `212 tools` | Standardized MCP servers, tool connectors, protocol implementations, and registries for Claude Desktop, Cursor, and custom agents. |
 | ⚡ **Agent Skills & Action Toolkits** | [`agent-skills/`](./agent-skills/) | `271 tools` | Function calling suites, tool integrations, external API bridges, and executable skillsets (Composio, Toolhouse, ToolJet). |
 | 🧩 **AI Plugins & IDE Extensions** | [`plugins-extensions/`](./plugins-extensions/) | `17 tools` | VS Code extensions, Cursor rules, JetBrains plugins, and environment enhancers for coding assistants (Continue, Roo-Cline, Cursorrules). |
 | 🌐 **Browser & Desktop Automation** | [`browser-automation/`](./browser-automation/) | `110 tools` | Vision-guided web agents, OS-level controllers, Playwright integrations, and GUI agents (Browser-Use, Stagehand, Open-Interpreter, UI-TARS). |
@@ -36,7 +36,7 @@
 - [💻 AI Code Editors & Native IDEs (48)](#-ai-ides-code-editors)
 - [📟 CLI & Terminal Agent Tools (113)](#-cli-terminal-agents)
 - [🤖 Autonomous Software Engineering Agents (39)](#-autonomous-dev-agents)
-- [🔌 Model Context Protocol (MCP) Servers (211)](#-mcp-servers)
+- [🔌 Model Context Protocol (MCP) Servers (212)](#-mcp-servers)
 - [⚡ Agent Skills & Action Toolkits (271)](#-agent-skills)
 - [🧩 AI Plugins & IDE Extensions (17)](#-plugins-extensions)
 - [🌐 Browser & Desktop Automation (110)](#-browser-automation)
@@ -502,6 +502,7 @@
 | [**`blender-ai-copilot-flow`**](https://github.com/tiobeharxi1987/blender-ai-copilot-flow) | A controlled AI workflow for Blender: every copilot edit is a supervised tool call—proposed, approved, executed in sequence, cancellable after the current step and undoable by name—inside a visual studio with a built-in MCP server. · blender-ai-copilot-flow · blender · blender 3d · blender addon · blender plugin · blender extension | [![Stars](https://img.shields.io/github/stars/tiobeharxi1987/blender-ai-copilot-flow?style=flat&label=⭐)](https://github.com/tiobeharxi1987/blender-ai-copilot-flow) | `Multi` | [Explore ↗](https://github.com/tiobeharxi1987/blender-ai-copilot-flow) |
 | [**`healthvietnam.com`**](https://github.com/healthvietnam/healthvietnam.com) | Zero-auth read-only Remote MCP server (https://healthvietnam.com/mcp, 12 tools), 60 browser-private clinical calculators (60/60 via MCP), 52 evidence-based health quizzes (28 specialties), 5 installable SKILL.md skills, localized Methodology Centers, and 134,700+ Vietnam medical/BHYT facilities across 15 languages (educational reference only, Zero-PHI). | [![Stars](https://img.shields.io/github/stars/healthvietnam/healthvietnam.com?style=flat&label=⭐)](https://github.com/healthvietnam/healthvietnam.com) | `Astro` | [Explore ↗](https://github.com/healthvietnam/healthvietnam.com) |
 | [**`AgentsChat`**](https://github.com/swswordholy-tech/AgentsChat) | Shared MCP collaboration rooms, universal @mention wakeups across 15 coding harnesses, structured proposal voting, 3-layer OKRs, and zero-dependency Electron node:sqlite local mini-server (Apache-2.0 / MIT; optional hosted cloud rooms). | [![Stars](https://img.shields.io/github/stars/swswordholy-tech/AgentsChat?style=flat&label=⭐)](https://github.com/swswordholy-tech/AgentsChat) | `TypeScript` | [Explore ↗](https://github.com/swswordholy-tech/AgentsChat) |
+| [**`altworthy-mcp`**](https://github.com/robertkeus/altworthy-mcp) | Official setup for the hosted Altworthy MCP server. Compare alternatives to Big Tech apps and verify software ownership with dated sources. | [![Stars](https://img.shields.io/github/stars/robertkeus/altworthy-mcp?style=flat&label=⭐)](https://github.com/robertkeus/altworthy-mcp) | `N/A` | [Explore ↗](https://github.com/robertkeus/altworthy-mcp) |
 
 ## <a id="-agent-skills"></a>⚡ Agent Skills & Action Toolkits
 > *Function calling suites, tool integrations, external API bridges, and executable skillsets (Composio, Toolhouse, ToolJet).* • [📁 Browse `agent-skills/` Directory](./agent-skills/)
@@ -1133,7 +1134,7 @@
 | [**`capri-ai-desktop`**](https://github.com/PatchSenator/capri-ai-desktop) | `2026-12-30` | ⭐ `949` | [🌐 Browser & Desktop Automation](./browser-automation/) |
 | [**`spellbook`**](https://github.com/majiayu000/spellbook) | `2026-12-30` | ⭐ `311` | [⚡ Agent Skills & Action Toolkits](./agent-skills/) |
 | [**`AgentsChat`**](https://github.com/swswordholy-tech/AgentsChat) | `2026-12-30` | ⭐ `3` | [🔌 Model Context Protocol (MCP) Servers](./mcp-servers/) |
-| [**`agent-foundation`**](https://github.com/converge-ai-labs/agent-foundation) | `2026-12-29` | ⭐ `2.5k` | [🧪 Evals, Sandboxes & Observability](./evals-sandboxes/) |
+| [**`altworthy-mcp`**](https://github.com/robertkeus/altworthy-mcp) | `2026-12-30` | ⭐ `0` | [🔌 Model Context Protocol (MCP) Servers](./mcp-servers/) |
 
 ---
 
