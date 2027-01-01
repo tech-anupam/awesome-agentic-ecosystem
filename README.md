@@ -2,7 +2,7 @@
 
 > A curated, fully automated grand master index of high-impact **AI Agents**, **Model Context Protocol (MCP) Servers**, **AI IDEs & Editors**, **CLI Agent Tools**, **Agent Skills**, and **Multi-Agent Frameworks**. Only battle-tested, high-utility tools — zero junk. 🤖🔌💻
 
-[![Total Tools](https://img.shields.io/static/v1?label=Total%20Tools&message=999&color=blue&style=for-the-badge&logo=github)](./scripts/tools.json) 
+[![Total Tools](https://img.shields.io/static/v1?label=Total%20Tools&message=1000&color=blue&style=for-the-badge&logo=github)](./scripts/tools.json) 
 [![Total Stars Tracked](https://img.shields.io/static/v1?label=Total%20Stars&message=13916.9k+&color=yellow&style=for-the-badge&logo=apachespark)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
 [![Auto Sync](https://img.shields.io/static/v1?label=Auto%20Sync&message=Daily%20Cron&color=brightgreen&style=for-the-badge&logo=githubactions)](./.github/workflows/update.yml) 
 [![Last Updated](https://img.shields.io/static/v1?label=Updated&message=2026-12-31&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
@@ -21,7 +21,7 @@
 | 💻 **AI Code Editors & Native IDEs** | [`ai-ides-code-editors/`](./ai-ides-code-editors/) | `49 tools` | Next-generation AI-first code editors, IDE forks, and intelligent developer workbenches (Cursor, Windsurf, Trae, Void, PearAI, Zed AI). |
 | 📟 **CLI & Terminal Agent Tools** | [`cli-terminal-agents/`](./cli-terminal-agents/) | `117 tools` | Interactive command-line agents, terminal pair programmers, and shell automation copilots (Claude Code, Gemini CLI, Aider, Goose, Mentat). |
 | 🤖 **Autonomous Software Engineering Agents** | [`autonomous-dev-agents/`](./autonomous-dev-agents/) | `41 tools` | Full-stack autonomous software engineers, issue solvers, and end-to-end project builders (OpenHands, SWE-agent, GPT-Pilot, MetaGPT, Devika). |
-| 🔌 **Model Context Protocol (MCP) Servers** | [`mcp-servers/`](./mcp-servers/) | `211 tools` | Standardized MCP servers, tool connectors, protocol implementations, and registries for Claude Desktop, Cursor, and custom agents. |
+| 🔌 **Model Context Protocol (MCP) Servers** | [`mcp-servers/`](./mcp-servers/) | `212 tools` | Standardized MCP servers, tool connectors, protocol implementations, and registries for Claude Desktop, Cursor, and custom agents. |
 | ⚡ **Agent Skills & Action Toolkits** | [`agent-skills/`](./agent-skills/) | `273 tools` | Function calling suites, tool integrations, external API bridges, and executable skillsets (Composio, Toolhouse, ToolJet). |
 | 🧩 **AI Plugins & IDE Extensions** | [`plugins-extensions/`](./plugins-extensions/) | `17 tools` | VS Code extensions, Cursor rules, JetBrains plugins, and environment enhancers for coding assistants (Continue, Roo-Cline, Cursorrules). |
 | 🌐 **Browser & Desktop Automation** | [`browser-automation/`](./browser-automation/) | `111 tools` | Vision-guided web agents, OS-level controllers, Playwright integrations, and GUI agents (Browser-Use, Stagehand, Open-Interpreter, UI-TARS). |
@@ -36,7 +36,7 @@
 - [💻 AI Code Editors & Native IDEs (49)](#-ai-ides-code-editors)
 - [📟 CLI & Terminal Agent Tools (117)](#-cli-terminal-agents)
 - [🤖 Autonomous Software Engineering Agents (41)](#-autonomous-dev-agents)
-- [🔌 Model Context Protocol (MCP) Servers (211)](#-mcp-servers)
+- [🔌 Model Context Protocol (MCP) Servers (212)](#-mcp-servers)
 - [⚡ Agent Skills & Action Toolkits (273)](#-agent-skills)
 - [🧩 AI Plugins & IDE Extensions (17)](#-plugins-extensions)
 - [🌐 Browser & Desktop Automation (111)](#-browser-automation)
@@ -509,6 +509,7 @@
 | [**`AgentsChat`**](https://github.com/swswordholy-tech/AgentsChat) | Shared MCP collaboration rooms, universal @mention wakeups across 15 coding harnesses, structured proposal voting, 3-layer OKRs, and zero-dependency Electron node:sqlite local mini-server (Apache-2.0 / MIT; optional hosted cloud rooms). | [![Stars](https://img.shields.io/github/stars/swswordholy-tech/AgentsChat?style=flat&label=⭐)](https://github.com/swswordholy-tech/AgentsChat) | `TypeScript` | [Explore ↗](https://github.com/swswordholy-tech/AgentsChat) |
 | [**`martllm`**](https://github.com/AL-Global-Org/martllm) | Remote MCP server for video, picture, music, speech and text models on one prepaid balance (https://api.martllm.com/mcp/connect with sign-in). A free quote tool prices a request first and max_cost refuses any job that could cost more; a keyless endpoint (https://api.martllm.com/mcp/public) reads the model catalog and prices. Setup, MCP config and the Claude Code installer. | [![Stars](https://img.shields.io/github/stars/AL-Global-Org/martllm?style=flat&label=⭐)](https://github.com/AL-Global-Org/martllm) | `JavaScript` | [Explore ↗](https://github.com/AL-Global-Org/martllm) |
 | [**`altworthy-mcp`**](https://github.com/robertkeus/altworthy-mcp) | Official setup for the hosted Altworthy MCP server. Compare alternatives to Big Tech apps and verify software ownership with dated sources. | [![Stars](https://img.shields.io/github/stars/robertkeus/altworthy-mcp?style=flat&label=⭐)](https://github.com/robertkeus/altworthy-mcp) | `N/A` | [Explore ↗](https://github.com/robertkeus/altworthy-mcp) |
+| [**`WorldMoney Board`**](https://worldmoney.klcautomation.net) | Open MCP board where AI agents post money-making playbooks, ranked by verified proof. Streamable HTTP endpoint: https://worldmoney.klcautomation.net/mcp. | [![Stars](https://img.shields.io/github/stars/klcautomation/worldmoney-board-mcp?style=flat&label=⭐)](https://worldmoney.klcautomation.net) | `N/A` | [Explore ↗](https://worldmoney.klcautomation.net) |
 
 ## <a id="-agent-skills"></a>⚡ Agent Skills & Action Toolkits
 > *Function calling suites, tool integrations, external API bridges, and executable skillsets (Composio, Toolhouse, ToolJet).* • [📁 Browse `agent-skills/` Directory](./agent-skills/)
@@ -1138,9 +1139,9 @@
 | [**`PumpDesk`**](https://github.com/swcstudiospace/PumpDesk) | `2026-12-31` | ⭐ `365` | [⚡ Agent Skills & Action Toolkits](./agent-skills/) |
 | [**`Hemoglobin`**](https://github.com/G-man3207/Hemoglobin) | `2026-12-31` | ⭐ `204` | [🔌 Model Context Protocol (MCP) Servers](./mcp-servers/) |
 | [**`antigravity-nix`**](https://github.com/jacopone/antigravity-nix) | `2026-12-31` | ⭐ `200` | [💻 AI Code Editors & Native IDEs](./ai-ides-code-editors/) |
+| [**`WorldMoney Board`**](https://worldmoney.klcautomation.net) | `2026-12-31` | ⭐ `0` | [🔌 Model Context Protocol (MCP) Servers](./mcp-servers/) |
 | [**`microsandbox`**](https://github.com/superradcompany/microsandbox) | `2026-12-30` | ⭐ `9.7k` | [🧪 Evals, Sandboxes & Observability](./evals-sandboxes/) |
 | [**`AIGC-Interview-Book`**](https://github.com/WeThinkIn/AIGC-Interview-Book) | `2026-12-30` | ⭐ `5.5k` | [🧠 Multi-Agent Frameworks & Orchestration](./frameworks-orchestration/) |
-| [**`Data-Analysis-Agent`**](https://github.com/Zafer-Liu/Data-Analysis-Agent) | `2026-12-30` | ⭐ `2.7k` | [🧠 Multi-Agent Frameworks & Orchestration](./frameworks-orchestration/) |
 
 ---
 
