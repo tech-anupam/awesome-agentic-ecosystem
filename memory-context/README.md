@@ -4,9 +4,9 @@
 
 [← Back to Main Repository](../README.md) • [⭐ Star Repository](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
-[![Tools in Category](https://img.shields.io/static/v1?label=Tools&message=41&color=blue&style=for-the-badge)](./) 
-[![Category Stars](https://img.shields.io/static/v1?label=Category%20Stars&message=962.1k+&color=yellow&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
-[![Updated](https://img.shields.io/static/v1?label=Updated&message=2026-12-31&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem)
+[![Tools in Category](https://img.shields.io/static/v1?label=Tools&message=40&color=blue&style=for-the-badge)](./) 
+[![Category Stars](https://img.shields.io/static/v1?label=Category%20Stars&message=795.3k+&color=yellow&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
+[![Updated](https://img.shields.io/static/v1?label=Updated&message=2027-01-01&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
 ---
 
@@ -14,7 +14,6 @@
 
 | Tool | Description | Stars | Language | Direct Link |
 | :--- | :--- | :---: | :---: | :---: |
-| [**`graphify`**](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store. | [![Stars](https://img.shields.io/github/stars/Graphify-Labs/graphify?style=flat&label=⭐)](https://github.com/Graphify-Labs/graphify) | `Python` | [Explore ↗](https://github.com/Graphify-Labs/graphify) |
 | [**`claude-mem`**](https://github.com/thedotmack/claude-mem) | Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More | [![Stars](https://img.shields.io/github/stars/thedotmack/claude-mem?style=flat&label=⭐)](https://github.com/thedotmack/claude-mem) | `JavaScript` | [Explore ↗](https://github.com/thedotmack/claude-mem) |
 | [**`MiroFish`**](https://github.com/666ghj/MiroFish) | A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物 | [![Stars](https://img.shields.io/github/stars/666ghj/MiroFish?style=flat&label=⭐)](https://github.com/666ghj/MiroFish) | `Python` | [Explore ↗](https://github.com/666ghj/MiroFish) |
 | [**`ai-agent-book`**](https://github.com/bojieli/ai-agent-book) | 《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码 | [![Stars](https://img.shields.io/github/stars/bojieli/ai-agent-book?style=flat&label=⭐)](https://github.com/bojieli/ai-agent-book) | `Python` | [Explore ↗](https://github.com/bojieli/ai-agent-book) |
@@ -29,7 +28,7 @@
 | [**`dolt`**](https://github.com/dolthub/dolt) | Dolt – Git for Data | [![Stars](https://img.shields.io/github/stars/dolthub/dolt?style=flat&label=⭐)](https://github.com/dolthub/dolt) | `Go` | [Explore ↗](https://github.com/dolthub/dolt) |
 | [**`Memori`**](https://github.com/MemoriLabs/Memori) | Memori is agent-native memory infrastructure. A LLM-agnostic layer that turns agent execution and conversation into structured, persistent state for production systems. Built for enterprise, Memori works with the data infrastructure you already run, no rip-and-replace, and deploys across managed cloud, single-tenant cloud, VPC, and on-premises. | [![Stars](https://img.shields.io/github/stars/MemoriLabs/Memori?style=flat&label=⭐)](https://github.com/MemoriLabs/Memori) | `Python` | [Explore ↗](https://github.com/MemoriLabs/Memori) |
 | [**`semantica`**](https://github.com/semantica-agi/semantica) | Graph-Native Semantic Layer for Trustworthy Enterprise AI | [![Stars](https://img.shields.io/github/stars/semantica-agi/semantica?style=flat&label=⭐)](https://github.com/semantica-agi/semantica) | `Python` | [Explore ↗](https://github.com/semantica-agi/semantica) |
-| [**`memU`**](https://github.com/NevaMind-AI/memU) | Personal memory across agents | [![Stars](https://img.shields.io/github/stars/NevaMind-AI/memU?style=flat&label=⭐)](https://github.com/NevaMind-AI/memU) | `Python` | [Explore ↗](https://github.com/NevaMind-AI/memU) |
+| [**`memU`**](https://github.com/NevaMind-AI/memU) | Open-source personal memory for AI agents. One long-term memory shared by Claude Code, Codex, Cursor, OpenClaw and more. | [![Stars](https://img.shields.io/github/stars/NevaMind-AI/memU?style=flat&label=⭐)](https://github.com/NevaMind-AI/memU) | `Python` | [Explore ↗](https://github.com/NevaMind-AI/memU) |
 | [**`EverOS`**](https://github.com/EverMind-AI/EverOS) | Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, OpenClaw, Hermes, and DeepSeek Harness. | [![Stars](https://img.shields.io/github/stars/EverMind-AI/EverOS?style=flat&label=⭐)](https://github.com/EverMind-AI/EverOS) | `Python` | [Explore ↗](https://github.com/EverMind-AI/EverOS) |
 | [**`Octop`**](https://github.com/TencentCloud/Octop) | A smarter, self-hosted AI assistant — multi-user, multi-agent. | [![Stars](https://img.shields.io/github/stars/TencentCloud/Octop?style=flat&label=⭐)](https://github.com/TencentCloud/Octop) | `Python` | [Explore ↗](https://github.com/TencentCloud/Octop) |
 | [**`letta`**](https://github.com/letta-ai/letta) | Letta (formerly MemGPT) is a framework for creating stateful LLM services and AI agents with perpetual long-term memory. | [![Stars](https://img.shields.io/github/stars/letta-ai/letta?style=flat&label=⭐)](https://github.com/letta-ai/letta) | `Python` | [Explore ↗](https://github.com/letta-ai/letta) |
