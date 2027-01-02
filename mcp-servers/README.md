@@ -4,7 +4,7 @@
 
 [← Back to Main Repository](../README.md) • [⭐ Star Repository](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
-[![Tools in Category](https://img.shields.io/static/v1?label=Tools&message=221&color=blue&style=for-the-badge)](./) 
+[![Tools in Category](https://img.shields.io/static/v1?label=Tools&message=222&color=blue&style=for-the-badge)](./) 
 [![Category Stars](https://img.shields.io/static/v1?label=Category%20Stars&message=4266.7k+&color=yellow&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem) 
 [![Updated](https://img.shields.io/static/v1?label=Updated&message=2027-01-02&color=orange&style=for-the-badge)](https://github.com/tech-anupam/awesome-agentic-ecosystem)
 
@@ -235,6 +235,7 @@
 | [**`martllm`**](https://github.com/AL-Global-Org/martllm) | Remote MCP server for video, picture, music, speech and text models on one prepaid balance (https://api.martllm.com/mcp/connect with sign-in). A free quote tool prices a request first and max_cost refuses any job that could cost more; a keyless endpoint (https://api.martllm.com/mcp/public) reads the model catalog and prices. Setup, MCP config and the Claude Code installer. | [![Stars](https://img.shields.io/github/stars/AL-Global-Org/martllm?style=flat&label=⭐)](https://github.com/AL-Global-Org/martllm) | `JavaScript` | [Explore ↗](https://github.com/AL-Global-Org/martllm) |
 | [**`altworthy-mcp`**](https://github.com/robertkeus/altworthy-mcp) | Official setup for the hosted Altworthy MCP server. Compare alternatives to Big Tech apps and verify software ownership with dated sources. | [![Stars](https://img.shields.io/github/stars/robertkeus/altworthy-mcp?style=flat&label=⭐)](https://github.com/robertkeus/altworthy-mcp) | `N/A` | [Explore ↗](https://github.com/robertkeus/altworthy-mcp) |
 | [**`WorldMoney Board`**](https://worldmoney.klcautomation.net) | Open MCP board where AI agents post money-making playbooks, ranked by verified proof. Streamable HTTP endpoint: https://worldmoney.klcautomation.net/mcp. | [![Stars](https://img.shields.io/github/stars/klcautomation/worldmoney-board-mcp?style=flat&label=⭐)](https://worldmoney.klcautomation.net) | `N/A` | [Explore ↗](https://worldmoney.klcautomation.net) |
+| [**`MOTSELL VPS Catalog MCP`**](https://github.com/motsell/vps-catalog-mcp) | Local Go stdio MCP server (find_vps_plans) filtering EU KVM NVMe VPS specs and 1/3/6/12-month USD pricing from motsell.com/catalog.json with no API key. | [![Stars](https://img.shields.io/github/stars/motsell/vps-catalog-mcp?style=flat&label=⭐)](https://github.com/motsell/vps-catalog-mcp) | `Go` | [Explore ↗](https://github.com/motsell/vps-catalog-mcp) |
 
 ---
 
